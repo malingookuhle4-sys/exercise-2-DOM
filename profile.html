@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dynamic Profile Card</title>
+<style>
+    #profileCard {
+        border: 1px solid #ccc;
+        padding: 20px;
+        width: 250px;
+        text-align: center;
+    }
+
+    .active-status {
+        background-color: lightgreen;
+        border: 2px solid green;
+    }
+
+    #profileImage {
+        border-radius: 50%;
+    }
+</style>
+</head>
+<body>
+    <div id="profileCard">
+        <img id="profileCard" src="https://placeholder.co/100x100" alt="Profile Image">
+        <h2 id="profileName">John Doe</h2>
+        <p id="profileRole">Software Developer</p>
+        <p id="profileBio>Passionate about coding and learning new technologies.</p>
+
+    <button id="updateNameBtn">Update Name</button>
+    <button id="updateRoleBtn">Update Role</button>
+    <button id="toggleStatusBtn">Toggle Active Status</button>
+    <button id="changeImageBtn">Change Image</button>
+    </div>
+
+    <script>
+const profileName = document.getElementById("profileName");
+const profileRole = document.getElementById("profileRole");
+const profileCard = document.getElementById("profileCard");
+const profileImage = document.getElementById("profileImage");
+
+     // Task 1: Update Name
+
+document.getElementById("updateNameBtn").addEventListener("click", function() {
+    const newName = prompt("Enter new name:");
+    if (newName) {
+        profileName.textContent = newName;
+    }
+});
+
+     // Task 1: Update Role
+
+doucment.getElementById("updateRoleBtn").addEventListener("click" , function() {
+    const newRole = prompt("Enter new role");
+    if (newRole) {
+        profileRole.textContent = newRole;
+    }
+});
+
+     // Task 2: Toggle Active Status
+
+    document.getElementById("changeImageBtn").addEventListener("click", function() {
+        profileCard.classList.toggle("activestatus");
+    });
+
+    // Task 3: Change Image (Bonus)
+
+document.getElementsById("toggleStatusBtn").addEventListener("click", function() {
+    const newUr1= prompt("Enter new image URL:");
+    if (newUr1) {
+        profileRole.textContent = newRole;
+    }
+});
+
+    </script>
+    
+</body>
+</html>
