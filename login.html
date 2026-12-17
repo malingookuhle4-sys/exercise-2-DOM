@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>MobiWash - Login</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- SIDEBAR -->
+<aside id="sidebar">
+<button id="sidebarToggle">☰</button>
+<nav class="nav-links">
+<a href="#">Home</a>
+<a href="#">Bookings</a>
+<a href="#">Services</a>
+<a href="#">Contact</a>
+</nav>
+</aside>
+
+<!-- LOGIN FORM -->
+<main class="login-container">
+<h1>MobiWash</h1>
+<p>Online Booking System</p>
+
+<form id="loginForm">
+<label for="username">Username</label>
+<input type="text" id="username" placeholder="Enter username" required>
+
+<label for="password">Password</label>
+<input type="password" id="password" placeholder="Enter password" required>
+
+<button type="submit">Login</button>
+</form>
+<p class="hint">Demo: admin / password123</p>
+</main>
+
+<!-- ERROR MODAL -->
+<div id="errorModal" class="modal">
+<div class="modal-content">
+<span id="closeModal" class="close-btn">&times;</span>
+<h2>Login Failed</h2>
+<p>Incorrect username or password. Please try again.</p>
+<button onclick="document.getElementById('errorModal').style.display='none'">OK</button>
+</div>
+</div>
+
+<script src="main.js"></script>
+</body>
+</html>
